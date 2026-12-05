@@ -1,0 +1,28 @@
+{
+  "slug": "hubspot-cnpj-enrichment-territory-lead-route",
+  "name": "HubSpot CNPJ Enrichment & Territory Lead Router",
+  "platform": "hubspot",
+  "niche": "HubSpot App Marketplace • RevOps & Data Enrichment",
+  "pitch_summary": "Instantly enriches Brazilian companies in HubSpot with Receita Federal CNPJ data (capital social, CNAE, active status) and automatically routes inbound leads to account executives using deterministic geographic and segment rules.",
+  "price_display": "R$ 299,00/mês",
+  "actions": [
+    "enrich_company_cnpj",
+    "calculate_territory_routing",
+    "sync_hubspot_deal_properties"
+  ],
+  "sample_payload": {
+    "cnpj": "45.983.142/0001-96",
+    "hubspot_company_id": 98412035,
+    "cnae_principal": "6204-0/00",
+    "capital_social": 150000.0,
+    "situacao_cadastral": "ATIVA",
+    "assigned_territory": "Sudeste - Enterprise"
+  },
+  "scopes": [
+    "crm.objects.companies.read",
+    "crm.objects.companies.write",
+    "crm.objects.contacts.write",
+    "crm.schemas.custom.read"
+  ],
+  "payment_url": "https://buy.stripe.com/5kQaEZbsl3lU3tWgUH9MZ0c"
+}
